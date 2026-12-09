@@ -62,10 +62,16 @@ is discovered at startup.
 ## Uninstall
 
 ```sh
-rm ~/.config/opencode/themes/mocha-oled.json
+~/Projects/mocha-oled/install.sh --uninstall
 ```
 
-`./install.sh` accepts `--dry-run` to show what it would do.
+This removes the installed theme file (or symlink) from
+`${XDG_CONFIG_HOME:-$HOME/.config}/opencode/themes/`, but only if it really
+belongs to this checkout. The script leaves `cli.json` untouched, so switch to
+another theme there if you no longer want `mocha-oled` selected.
+
+`./install.sh` also accepts `--dry-run` to show what it would do, and `--copy`
+to install a real file instead of a symlink.
 
 ## Palette source
 
