@@ -54,15 +54,15 @@
     "background": {
       "base": "$hue.neutral.900",
       "raised": {
-        "base": "$hue.neutral.700",
-        "high": "$hue.neutral.600",
-        "max": "$hue.neutral.500"
+        "base": "$hue.neutral.900",
+        "high": "$hue.neutral.800",
+        "max": "$hue.neutral.700"
       },
       "action": {
         "primary": {
           "base": "transparent",
-          "$hovered": "$hue.neutral.700",
-          "$focused": "$hue.blue.600",
+          "$hovered": "$hue.neutral.800",
+          "$focused": "$hue.neutral.700",
           "$selected": "transparent"
         },
         "secondary": {
@@ -94,7 +94,7 @@
       "base": "$hue.neutral.600"
     },
     "scrollbar": {
-      "base": "$hue.neutral.400"
+      "base": "$hue.neutral.500"
     },
     "diff": {
       "text": {
@@ -106,7 +106,7 @@
       "background": {
         "added": "$hue.green.800",
         "removed": "$hue.red.800",
-        "context": "$hue.neutral.700"
+        "context": "$hue.neutral.800"
       },
       "highlight": {
         "added": "$hue.green.300",
