@@ -1,0 +1,35 @@
+# mocha-oled theme for Alacritty (Catppuccin Mocha on true black).
+# Palette source: ~/Projects/mocha-oled/opencode/mocha-oled.json
+# The 16 ANSI slots mirror zsh/lib/tty-catppuccin.vtrgb.
+
+[colors.primary]
+background = "#000000"
+foreground = "#cdd6f4"
+
+[colors.cursor]
+text = "#000000"
+cursor = "#cdd6f4"
+
+[colors.selection]
+text = "#000000"
+background = "#313244"
+
+[colors.normal]
+black = "#000000"
+red = "#f38ba8"
+green = "#a6e3a1"
+yellow = "#f9e2af"
+blue = "#89b4fa"
+magenta = "#cba6f7"
+cyan = "#94e2d5"
+white = "#cdd6f4"
+
+[colors.bright]
+black = "#6c7086"
+red = "#f38ba8"
+green = "#a6e3a1"
+yellow = "#f9e2af"
+blue = "#89b4fa"
+magenta = "#cba6f7"
+cyan = "#94e2d5"
+white = "#cdd6f4"

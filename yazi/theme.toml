@@ -1,0 +1,120 @@
+# mocha-oled theme for yazi (Catppuccin Mocha on true black).
+# Palette source: ~/Projects/mocha-oled/opencode/mocha-oled.json
+
+[mgr]
+cwd = { fg = "#89b4fa" }
+
+hovered         = { fg = "#cdd6f4", bg = "#313244", bold = true }
+preview_hovered = { underline = true }
+
+find_keyword  = { fg = "#00ff9d", bold = true, italic = true, underline = true }
+find_position = { fg = "#fab387", bg = "reset", italic = true }
+
+marker_copied   = { fg = "#00ff9d", bg = "#00ff9d" }
+marker_cut      = { fg = "#f38ba8", bg = "#f38ba8" }
+marker_marked   = { fg = "#89b4fa", bg = "#89b4fa" }
+marker_selected = { fg = "#f9e2af", bg = "#f9e2af" }
+
+count_copied   = { fg = "#000000", bg = "#00ff9d" }
+count_cut      = { fg = "#000000", bg = "#f38ba8" }
+count_selected = { fg = "#000000", bg = "#f9e2af" }
+
+border_symbol = "│"
+border_style  = { fg = "#313244" }
+
+[tabs]
+active   = { fg = "#cdd6f4", bg = "#313244", bold = true }
+inactive = { fg = "#6c7086", bg = "#1e1e2e" }
+
+[mode]
+normal_main = { fg = "#cdd6f4", bg = "#313244", bold = true }
+normal_alt  = { fg = "#6c7086", bg = "#1e1e2e" }
+
+select_main = { fg = "#000000", bg = "#00ff9d", bold = true }
+select_alt  = { fg = "#00ff9d", bg = "#1e1e2e" }
+
+unset_main = { fg = "#000000", bg = "#f38ba8", bold = true }
+unset_alt  = { fg = "#f38ba8", bg = "#1e1e2e" }
+
+[status]
+overall   = { fg = "#cdd6f4", bg = "#000000" }
+sep_left  = { open = "", close = "" }
+sep_right = { open = "", close = "" }
+
+perm_type  = { fg = "#89b4fa" }
+perm_read  = { fg = "#f9e2af" }
+perm_write = { fg = "#f38ba8" }
+perm_exec  = { fg = "#00ff9d" }
+perm_sep   = { fg = "#6c7086" }
+
+progress_label  = { fg = "#cdd6f4", bold = true }
+progress_normal = { fg = "#89b4fa", bg = "#1e1e2e" }
+progress_error  = { fg = "#f38ba8", bg = "#1e1e2e" }
+
+[which]
+cols            = 3
+mask            = { bg = "#000000" }
+cand            = { fg = "#89dceb" }
+rest            = { fg = "#6c7086" }
+desc            = { fg = "#cdd6f4" }
+separator       = "  "
+separator_style = { fg = "#313244" }
+
+[confirm]
+border     = { fg = "#89b4fa" }
+title      = { fg = "#89b4fa" }
+content    = { fg = "#cdd6f4" }
+list       = { fg = "#cdd6f4" }
+btn_yes    = { fg = "#000000", bg = "#00ff9d", bold = true }
+btn_no     = { fg = "#cdd6f4", bg = "#1e1e2e" }
+btn_labels = ["  [Y]es  ", "  (N)o  "]
+
+[spot]
+border = { fg = "#89b4fa" }
+title  = { fg = "#89b4fa" }
+
+[notify]
+title_info  = { fg = "#89b4fa" }
+title_warn  = { fg = "#f9e2af" }
+title_error = { fg = "#f38ba8" }
+
+[filetype]
+rules = [
+  { mime = "image/*", fg = "#cba6f7" },
+  { mime = "video/*", fg = "#f9e2af" },
+  { mime = "audio/*", fg = "#fab387" },
+  { mime = "inode/empty", fg = "#6c7086" },
+  { mime = "application/zip", fg = "#f38ba8" },
+  { mime = "application/gzip", fg = "#f38ba8" },
+  { mime = "application/x-tar", fg = "#f38ba8" },
+  { mime = "application/x-bzip*", fg = "#f38ba8" },
+  { mime = "application/x-xz", fg = "#f38ba8" },
+  { mime = "application/x-7z-compressed", fg = "#f38ba8" },
+  { mime = "application/x-rar", fg = "#f38ba8" },
+  { url = "*/", fg = "#89b4fa", bold = true },
+  { url = "*", is = "exec", fg = "#00ff9d" },
+  { url = "*", is = "orphan", fg = "#f38ba8" },
+  { url = "*", is = "link", fg = "#89dceb" },
+]
+
+[icon]
+prepend_dirs = [
+  { name = "Projects", text = "", fg = "#89b4fa" },
+  { name = "dotfiles", text = "", fg = "#00ff9d" },
+  { name = "scripts", text = "", fg = "#a6e3a1" },
+  { name = "nvim", text = "", fg = "#a6e3a1" },
+  { name = "zsh", text = "", fg = "#a6e3a1" },
+  { name = "xmonad", text = "󰍹", fg = "#89dceb" },
+  { name = "xmobar", text = "󰍹", fg = "#89dceb" },
+  { name = "alacritty", text = "", fg = "#f38ba8" },
+  { name = "dunst", text = "󰂚", fg = "#f9e2af" },
+  { name = "opencode", text = "󰚩", fg = "#cba6f7" },
+  { name = "git", text = "", fg = "#fab387" },
+  { name = "fontconfig", text = "", fg = "#cdd6f4" },
+  { name = "systemd-configs", text = "", fg = "#89dceb" },
+  { name = "isos", text = "󰗮", fg = "#f9e2af" },
+  { name = "Audio", text = "󰍬", fg = "#a6e3a1" },
+  { name = "Recordings", text = "󰍬", fg = "#a6e3a1" },
+  { name = "Screenshots", text = "󰹑", fg = "#cba6f7" },
+  { name = "screenshots", text = "󰹑", fg = "#cba6f7" },
+]
