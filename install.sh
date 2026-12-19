@@ -7,7 +7,7 @@
 set -euo pipefail
 
 PROJECT_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
-SOURCE=$PROJECT_DIR/mocha-oled.json
+SOURCE=$PROJECT_DIR/opencode/mocha-oled.json
 CONFIG_DIR=${XDG_CONFIG_HOME:-$HOME/.config}
 THEME_DIR=$CONFIG_DIR/opencode/themes
 TARGET=$THEME_DIR/mocha-oled.json

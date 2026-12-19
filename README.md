@@ -4,7 +4,7 @@ Catppuccin Mocha palette on a pitch-black OLED background.
 
 This repository contains theme variants for different tools:
 
-- `mocha-oled.json` - [OpenCode](https://opencode.ai) theme
+- `opencode/mocha-oled.json` - [OpenCode](https://opencode.ai) theme
 - `bat/mocha-oled.tmTheme` - [bat](https://github.com/sharkdp/bat) syntax theme
 
 The themes are dark-only on purpose. Surfaces are anchored on `#000000`, so they
@@ -38,7 +38,7 @@ git clone https://github.com/nurefexc/mocha-oled.git ~/Projects/mocha-oled
 ~/Projects/mocha-oled/install.sh
 ```
 
-The installer symlinks `mocha-oled.json` into
+The installer symlinks `opencode/mocha-oled.json` into
 `${XDG_CONFIG_HOME:-$HOME/.config}/opencode/themes/`. Use `./install.sh --copy`
 for a real copy.
 
